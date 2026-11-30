@@ -1,0 +1,2 @@
+data/SeoulBikeData.csv -text
+airflow/start.sh text eol=lf
