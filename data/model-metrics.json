@@ -1,0 +1,24 @@
+{
+  "model_version": "seoul-hgb-v1",
+  "data_sha256": "373339b71a8935d69e9af0abf26a70744632119862eeb3919efb389a7b749c60",
+  "train_from": "2017-12-01",
+  "train_through": "2018-08-31",
+  "train_rows": 6528,
+  "test_from": "2018-09-01",
+  "test_through": "2018-11-30",
+  "test_rows": 1937,
+  "high_load_threshold": 1000,
+  "high_load_test_rows": 792,
+  "model": {
+    "mae": 229.499,
+    "wape_pct": 24.835,
+    "high_load_precision": 0.9281,
+    "high_load_recall": 0.6679
+  },
+  "calendar_baseline": {
+    "mae": 407.806,
+    "wape_pct": 44.13,
+    "high_load_precision": 0.864,
+    "high_load_recall": 0.2487
+  }
+}
