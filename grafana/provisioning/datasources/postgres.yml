@@ -1,0 +1,21 @@
+apiVersion: 1
+
+datasources:
+  - name: Велопульс PostgreSQL
+    uid: velopulse-postgres
+    type: grafana-postgresql-datasource
+    access: proxy
+    url: postgres:5432
+    user: grafana_reader
+    isDefault: true
+    editable: false
+    jsonData:
+      database: velopulse
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+      maxOpenConns: 5
+      maxIdleConns: 2
+      timeInterval: 5s
+    secureJsonData:
+      password: $GRAFANA_DB_PASSWORD
